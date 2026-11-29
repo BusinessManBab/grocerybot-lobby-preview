@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Disallow: /town-rush.html
+Disallow: /api/
+Disallow: /ws/
+Disallow: /auth/
+Disallow: /account
+Disallow: /admin
+
+Sitemap: https://grocerybot.no/sitemap.xml

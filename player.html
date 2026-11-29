@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script src="/grocerybot-lobby-preview/static/preview-mock.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#c8102e">
+<meta name="description" content="Rating and recent ranked games for a Grocery Bot player.">
+<title>Player · Grocery Bot</title>
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Player · Grocery Bot">
+<meta property="og:description" content="Rating and recent ranked games for a Grocery Bot player.">
+<meta name="gb-auth" content="required">
+<meta property="og:image" content="https://grocerybot.no/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:image" content="https://grocerybot.no/og.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Grocery Bot">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/grocerybot-lobby-preview/static/assets/grocery-bot-icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/grocerybot-lobby-preview/apple-touch-icon.png">
+<script src="/grocerybot-lobby-preview/static/auth-hint.js"></script>
+<link rel="preload" href="/grocerybot-lobby-preview/static/assets/mulish-0.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/grocerybot-lobby-preview/static/assets/mulish-1.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/grocerybot-lobby-preview/static/assets/mulish-2.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/grocerybot-lobby-preview/static/assets/mulish-3.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/grocerybot-lobby-preview/static/assets/mulish-4.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/grocerybot-lobby-preview/static/fonts.css">
+<link rel="stylesheet" href="/grocerybot-lobby-preview/static/site.css">
+<link rel="stylesheet" href="/grocerybot-lobby-preview/static/game.css">
+<script src="/grocerybot-lobby-preview/static/grocery-bot.js" defer></script>
+<script src="/grocerybot-lobby-preview/static/page.js" defer></script>
+  <script type="module" crossorigin src="/grocerybot-lobby-preview/assets/player-Bick9JaQ.js"></script>
+  <link rel="modulepreload" crossorigin href="/grocerybot-lobby-preview/assets/modulepreload-polyfill-B5Qt9EMX.js">
+  <link rel="modulepreload" crossorigin href="/grocerybot-lobby-preview/assets/login-ui-Dw7RxviZ.js">
+  <link rel="modulepreload" crossorigin href="/grocerybot-lobby-preview/assets/site-DC2U9ohq.js">
+  <link rel="modulepreload" crossorigin href="/grocerybot-lobby-preview/assets/looks-DbjqM0y1.js">
+  <link rel="modulepreload" crossorigin href="/grocerybot-lobby-preview/assets/site-ui-UI55tjN7.js">
+</head>
+<body class="pages">
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="band">
+  <div class="shell band-inner">
+    <div class="brands">
+      <a class="lockup" href="/" aria-label="Grocery Bot home">
+        <img class="mark" src="/grocerybot-lobby-preview/static/assets/grocery-bot-mark.svg" alt="" width="26" height="34">
+        <span>Grocery Bot</span>
+      </a>
+      <a class="nmiai" href="https://ainm.no" aria-label="Part of NM i AI"><img src="/grocerybot-lobby-preview/static/assets/nmiai-logo.png" alt="" width="480" height="198"></a>
+    </div>
+    <nav aria-label="Main">
+      <a href="/admin" data-nav-admin>Admin</a>
+      <a class="nav-rules" href="/grocerybot-lobby-preview/how-to-play">How to play</a>
+      <a href="/grocerybot-lobby-preview/lobby" data-signed-in>Lobby</a>
+      <a href="/grocerybot-lobby-preview/leaderboard" data-signed-in>Leaderboard</a>
+      <a href="/grocerybot-lobby-preview/stats" data-signed-in>Stats</a>
+      <a class="signin" href="/auth/login?next=/grocerybot-lobby-preview/account" data-nav-account><span data-auth-out>Log in</span><span data-auth-in>Account</span></a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="page shell" aria-labelledby="player-name">
+  <header class="page-head team-head">
+    <div class="team-identity">
+      <div class="team-live" id="player-bot" data-live-bot data-follow data-color="red" data-state="idle" aria-hidden="true"></div>
+      <div>
+        <p class="kicker"><a class="inline-link" href="/grocerybot-lobby-preview/leaderboard">Leaderboard</a> · <span id="player-kicker">Grocery Bot</span></p>
+        <h1 id="player-name">Loading player ...</h1>
+        <p class="page-lede" id="player-lede">&nbsp;</p>
+      </div>
+    </div>
+    <div class="head-truck" id="player-truck" aria-hidden="true"></div>
+  </header>
+  <section class="panel ratings-panel" aria-labelledby="player-stats-title">
+    <h2 id="player-stats-title">Rating</h2>
+    <ul class="ratings" id="player-stats">
+      <li><span>Rating</span><strong data-stat="rating">–</strong></li>
+      <li><span>Rank</span><strong data-stat="rank">–</strong></li>
+      <li><span>Games</span><strong data-stat="matches">–</strong></li>
+      <li><span>Wins</span><strong data-stat="wins">–</strong></li>
+      <li><span>Podiums</span><strong data-stat="podiums">–</strong></li>
+    </ul>
+  </section>
+  <section class="panel games" aria-labelledby="player-matches-title">
+    <h2 id="player-matches-title">Recent ranked games</h2>
+    <div id="player-matches"></div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="shell foot-inner">
+    <p>Grocery Bot is an NM i AI challenge. Map data from OpenStreetMap contributors.</p>
+    <p class="foot-links"><a href="/grocerybot-lobby-preview/how-to-play">How to play</a><a href="/play">Practice</a><a href="https://github.com/astar-as/grocery-bot">Source</a><a href="/privacy">Privacy</a></p>
+  </div>
+</footer>
+</body>
+</html>

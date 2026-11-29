@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script src="/grocerybot-lobby-preview/static/preview-mock.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#c8102e">
+<meta name="description" content="Build and connect a Grocery Bot: the store, the trucks, ranked games, rating, actions, scoring and limits.">
+<title>How to play · Grocery Bot</title>
+<link rel="canonical" href="https://grocerybot.no/how-to-play">
+<meta property="og:url" content="https://grocerybot.no/how-to-play">
+<meta property="og:title" content="How to play · Grocery Bot">
+<meta property="og:description" content="Build and connect a Grocery Bot: the store, the trucks, ranked games, rating, actions, scoring and limits.">
+<meta property="og:image" content="https://grocerybot.no/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:image" content="https://grocerybot.no/og.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Grocery Bot">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/grocerybot-lobby-preview/static/assets/grocery-bot-icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/grocerybot-lobby-preview/apple-touch-icon.png">
+<script src="/grocerybot-lobby-preview/static/auth-hint.js"></script>
+<link rel="preload" href="/grocerybot-lobby-preview/static/assets/mulish-0.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/grocerybot-lobby-preview/static/assets/mulish-1.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/grocerybot-lobby-preview/static/assets/mulish-2.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/grocerybot-lobby-preview/static/assets/mulish-3.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/grocerybot-lobby-preview/static/assets/mulish-4.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/grocerybot-lobby-preview/static/fonts.css">
+<link rel="stylesheet" href="/grocerybot-lobby-preview/static/site.css">
+<link rel="stylesheet" href="/grocerybot-lobby-preview/static/game.css">
+<script src="/grocerybot-lobby-preview/static/grocery-bot.js" defer></script>
+<script src="/grocerybot-lobby-preview/static/page.js" defer></script>
+<link rel="stylesheet" href="/grocerybot-lobby-preview/static/dark-pages.css">
+  <script type="module" crossorigin src="/grocerybot-lobby-preview/assets/howToPlay-DHMsE0XH.js"></script>
+  <link rel="modulepreload" crossorigin href="/grocerybot-lobby-preview/assets/modulepreload-polyfill-B5Qt9EMX.js">
+  <link rel="modulepreload" crossorigin href="/grocerybot-lobby-preview/assets/looks-DbjqM0y1.js">
+  <link rel="modulepreload" crossorigin href="/grocerybot-lobby-preview/assets/site-ui-UI55tjN7.js">
+</head>
+<body class="pages dark-page">
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="band">
+  <div class="shell band-inner">
+    <div class="brands">
+      <a class="lockup" href="/" aria-label="Grocery Bot home">
+        <img class="mark" src="/grocerybot-lobby-preview/static/assets/grocery-bot-mark.svg" alt="" width="26" height="34">
+        <span>Grocery Bot</span>
+      </a>
+      <a class="nmiai" href="https://ainm.no" aria-label="Part of NM i AI"><img src="/grocerybot-lobby-preview/static/assets/nmiai-logo.png" alt="" width="480" height="198"></a>
+    </div>
+    <nav aria-label="Main">
+      <a href="/admin" data-nav-admin>Admin</a>
+      <a class="nav-rules" href="/grocerybot-lobby-preview/how-to-play">How to play</a>
+      <a href="/grocerybot-lobby-preview/lobby" data-signed-in>Lobby</a>
+      <a href="/grocerybot-lobby-preview/leaderboard" data-signed-in>Leaderboard</a>
+      <a href="/grocerybot-lobby-preview/stats" data-signed-in>Stats</a>
+      <a class="signin" href="/auth/login?next=/grocerybot-lobby-preview/account" data-nav-account><span data-auth-out>Log in</span><span data-auth-in>Account</span></a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="page shell" aria-labelledby="play-title">
+  <header class="page-head with-bot">
+    <div>
+      <h1 id="play-title">How to play</h1>
+      <p class="page-lede">Write a program that runs a whole grocery delivery: the robots in the store and the trucks in town. Everything you need to connect a bot, practice and play ranked is on this page. The lobby, leaderboard and stats open once you log in.</p>
+    </div>
+    <div class="page-bot" data-live-bot data-follow aria-hidden="true"></div>
+  </header>
+
+  <ol class="steps play-steps">
+    <li>
+      <div class="pose" data-pose="see" aria-hidden="true"></div>
+      <h3>Your bot sees the store and the town</h3>
+      <p>Every tick your program receives the open orders, your robots and your trucks as JSON. The CLI handles the connection. Any language works.</p>
+    </li>
+    <li>
+      <div class="pose" data-pose="move" aria-hidden="true"></div>
+      <h3>It runs the whole delivery</h3>
+      <p>Claim orders, steer the robots that pick and load them, and send the trucks out on the route you choose.</p>
+    </li>
+    <li>
+      <div class="pose" data-pose="deliver" aria-hidden="true"></div>
+      <h3>Every delivery scores</h3>
+      <p>Points for each order delivered, more for long trips, less when you are late. The best score in the lobby wins.</p>
+    </li>
+  </ol>
+
+  <div class="doc">
+    <nav class="toc" aria-label="On this page">
+      <a href="#game">The game</a>
+      <a href="#connect">Build and run your bot</a>
+      <a href="#v1">Played v1?</a>
+      <a href="#ranked">Ranked games</a>
+      <a href="#rating">Rating and ranks</a>
+      <a href="#actions">Actions</a>
+      <a href="#score">Scores and limits</a>
+      <a href="#errors">Errors</a>
+    </nav>
+
+    <div class="doc-body">
+      <section id="game">
+        <div class="scene" data-scene="block" aria-hidden="true"></div>
+        <h2>The game</h2>
+        <p>You run a grocery store in a Norwegian town with 5 trucks and 20 store robots. Customer orders appear on a list that every player in the lobby shares, and you all compete for the same orders. Nobody clicks during a game: your bot runs on your own computer and makes every decision.</p>
+        <dl class="facts">
+          <div><dt>Claim</dt><dd>Reserve an open order for one of your trucks, up to 5 orders per truck. If two players claim the same order in the same tick, the truck that can get there fastest wins it. The server answers every batch with <code class="inline">accepted</code>, which only means it arrived in time; a lost claim shows up in the next state's <code class="inline">rejected</code> list.</dd></div>
+          <div><dt>Pick</dt><dd>Steer the robots to the shelves and pick the items. Each robot carries 3 items and may act twice per tick. Walls, shelves and other robots block the way.</dd></div>
+          <div><dt>Load</dt><dd>Robots drop the items at the truck’s loading bay. Each fully picked order then loads for 30 seconds.</dd></div>
+          <div><dt>Deliver</dt><dd>Send the truck out with its orders, in the stop order you choose, on the default route or a faster one you find yourself.</dd></div>
+          <div><dt>Each tick</dt><dd>The game sends your bot the state, your bot replies within about a second, and every player’s actions resolve at the same time. A late reply means your bot does nothing that tick, unless an earlier reply queued a plan for it.</dd></div>
+          <div><dt>Time</dt><dd>A game is 600 ticks, one tick per second, so about 10 minutes. Each tick is 20 seconds of game time. It covers one day in town, from 06:00 to 23:00. The same map, seed and actions always give the same game.</dd></div>
+          <div><dt>Traffic</dt><dd>Rush hours at 07 to 09 and 15 to 17 slow the roads down, but every delivery completed then earns 20% more.</dd></div>
+          <div><dt>Difficulty</dt><dd>The difficulty only sets how much traffic there is. There are five levels: easy, medium, hard, expert and nightmare. A harder level jams more roads, slows more of them, slows rush hour further and changes the traffic more often. Everything else is the same: the map, the trucks and robots, the orders for a seed and the 600 ticks. Ranked games are always medium, which is also the default in practice and benchmark, so tune your bot on medium.</dd></div>
+        </dl>
+      </section>
+
+      <section id="connect">
+        <h2>Build and run your bot</h2>
+        <p>Install the CLI, or copy the setup prompt for your AI assistant. The installer works on macOS, Linux and Windows with WSL, and requires Python 3.11 or newer.</p>
+        <div class="get-started">
+          <div class="start-choices" aria-label="Choose how to get started">
+  <button type="button" data-start-choice="cli" aria-pressed="true" aria-label="CLI" title="CLI">
+    <svg class="terminal-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="2" y="3" width="16" height="14" rx="2"/><path d="m5 7 3 3-3 3m5 0h5"/></svg>
+  </button>
+  <button type="button" data-start-choice="prompt" aria-pressed="false" aria-label="AI assistant" title="AI assistant">
+    <span class="ai-icons" aria-hidden="true">
+      <img src="/grocerybot-lobby-preview/static/assets/claude.svg" alt="" title="Claude">
+      <img src="/grocerybot-lobby-preview/static/assets/openai.svg" alt="" title="OpenAI">
+      <img src="/grocerybot-lobby-preview/static/assets/gemini.svg" alt="" title="Gemini">
+      <span class="more-icons">+</span>
+    </span>
+  </button>
+</div>
+<div data-start-panel="cli" class="start-install">
+  <code>curl -fsSL https://grocerybot.no/install.sh | sh</code>
+  <textarea id="start-command" hidden readonly aria-label="CLI install command" spellcheck="false">curl -fsSL https://grocerybot.no/install.sh | sh</textarea>
+  <button class="start-copy" type="button" data-copy="start-command" aria-label="Copy install command"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M13 7V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2"/></svg></button>
+</div>
+<div data-start-panel="prompt" hidden>
+  <textarea id="start-prompt" hidden readonly aria-label="Participant setup prompt" spellcheck="false">Help me build a bot for Grocery Bot (https://grocerybot.no).
+
+1. Install the command line tool: curl -fsSL https://grocerybot.no/install.sh | sh
+2. Create a project with a working starter bot: grocerybot init my-bot
+3. Read the rules and the message format: grocerybot docs
+4. Run a local match and read the result: grocerybot practice --difficulty medium --seed 7
+5. Improve the bot step by step. It controls three things each tick: which orders to claim, how the store robots pick and load them, and how the trucks are dispatched and routed. Compare each change with: grocerybot benchmark --seeds 1-5
+
+Ranked games run at fixed times. I will create an API token on https://grocerybot.no/account and start the bot with: GROCERYBOT_API_KEY=... grocerybot ranked</textarea>
+  <button class="start-copy start-copy-prompt" type="button" data-copy="start-prompt"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M13 7V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2"/></svg> Copy setup prompt</button>
+</div>
+<p class="start-status" role="status" aria-live="polite"></p>
+        </div>
+        <p>Create a project with a working starter bot. The folder holds <code class="inline">ai.py</code>, a starter that plays badly on purpose, and the full protocol.</p>
+        <pre class="code">grocerybot init my-bot
+cd my-bot</pre>
+        <p>Practice whenever you like. <code class="inline">grocerybot practice</code> plays a whole game on your computer with the same messages and time limits as ranked. Add <code class="inline">--town oslo</code> (or any id from <code class="inline">--town list</code>) to practice in a ranked town; the first time, its map is downloaded and kept. The same bot and seed always give the same result, so you can measure every change.</p>
+        <pre class="code"><span class="k"># first delivery in light traffic</span>
+grocerybot practice --difficulty easy --seed 7 --ticks 180
+
+<span class="k"># a full game in ranked traffic (medium)</span>
+grocerybot practice --seed 7
+
+<span class="k"># measure a change: save, edit your bot, compare</span>
+grocerybot benchmark --seeds 1-5 --save before
+grocerybot benchmark --seeds 1-5 --compare before</pre>
+        <p>In a terminal, <code class="inline">grocerybot</code> shows a live screen: progress, the score race, every delivery and a little bot that cheers or worries with you, then a result card with where your points went. When an AI agent or a script runs it, or with <code class="inline">NO_COLOR=1</code>, it prints plain lines instead. Your bot's own logs on stderr show up on the screen as <code class="inline">AI: …</code>.</p>
+        <p>You can also watch your bot play in the browser. Log in, open <a class="inline-link" href="/play">the practice room</a>, create a room, copy the command from Connect your AI and run it in your bot folder. Practice never changes your rating.</p>
+        <p>A bot is any program that reads one JSON message per line from stdin and writes one reply per state to stdout. Write logs to stderr. The smallest valid bot does nothing and scores zero:</p>
+        <pre class="code"><span class="k">import</span> json
+<span class="k">import</span> sys
+
+<span class="k">for</span> line <span class="k">in</span> sys.stdin:
+    message = json.loads(line)
+    <span class="k">if</span> message[<span class="s">"type"</span>] == <span class="s">"state"</span>:
+        print(json.dumps({<span class="s">"tick"</span>: message[<span class="s">"tick"</span>], <span class="s">"actions"</span>: []}), flush=<span class="k">True</span>)</pre>
+      </section>
+
+      <section id="v1">
+        <h2>Played v1? You have a head start.</h2>
+        <p>The store works the way it did. Robots pick items under the same rules as in v1, so what you learned carries over. What’s new is that the groceries now have to be driven home to customers. The stores are in real towns with new layouts, so have your bot read the map from the game state rather than relying on fixed coordinates.</p>
+        <p>Want to try your old bot? Go to its folder and run <code class="inline">grocerybot practice</code>. Your v1 bot runs the store and a built-in driver handles the trucks. In ranked games, you write the truck logic yourself.</p>
+      </section>
+
+      <section id="ranked">
+        <div class="scene" data-scene="clock" aria-hidden="true"></div>
+        <h2>Ranked games</h2>
+        <p>Regular ranked games start at <span data-ranked-times>15:00 and 19:00</span> Norwegian time. Organizers can schedule extra ranked games. The <a class="inline-link" href="/">front page</a> shows the next start and check-in. Every ranked game counts toward your rating.</p>
+        <dl class="facts">
+          <div><dt>Log in</dt><dd>Log in and create an API token on <a class="inline-link" href="/grocerybot-lobby-preview/account#token">your account page</a>. The token is shown once. Creating a new one stops the old one.</dd></div>
+          <div><dt>Check in</dt><dd>Check-in opens 15 minutes before the start. Run the command below in your bot folder then, and keep it running until the game is over. There is nothing else to sign up for: if your bot is checked in when the game starts, you play. The <a class="inline-link" href="/grocerybot-lobby-preview/lobby">lobby</a> opens with check-in and shows every bot that has checked in.</dd></div>
+          <div><dt>Lobbies</dt><dd>At the start, the checked-in bots are split by rating into lobbies<span data-lobby-size></span>. Each lobby plays one game in a town drawn at random from the NM i AI qualifier towns (Bergen, Bodø, Grimstad, Molde, Oslo, Tromsø, Trondheim), and every player gets a different real shop in that town. Some towns seat fewer players: Molde takes at most 5. If too few bots check in, the game is cancelled.</dd></div>
+          <div><dt>Play</dt><dd>When the game starts your bot plays it automatically. Follow it live, then see results and replays in the <a class="inline-link" href="/grocerybot-lobby-preview/lobby">lobby</a>. Ratings are on the <a class="inline-link" href="/grocerybot-lobby-preview/leaderboard">leaderboard</a>.</dd></div>
+          <div><dt>Watch</dt><dd>During the game you can watch your own shop floor, but the view inside the other shops opens only when the game has finished, so nobody can copy another player’s picking live.</dd></div>
+        </dl>
+        <pre class="code">GROCERYBOT_API_KEY=gb2_... grocerybot ranked</pre>
+        <p>Replace <code class="inline">gb2_...</code> with your token. Anyone with the token plays as you, so keep it to yourself and out of git.</p>
+      </section>
+
+      <section id="rating">
+        <h2>Rating and ranks</h2>
+        <p>Everyone starts at 1000. After each ranked game your rating moves with your placement in the lobby: beat higher-rated bots and you climb more. It is an OpenSkill rating, which also gets more certain the more games you play. You get your first rank after 5 ranked games, and the top 10 ranked players hold Warehouse. Ratings are kept per season, and every season starts fresh at 1000. Games before the first season are pre-season free play. The leaderboard keeps each past season.</p>
+        <table class="levels">
+          <caption>Your rank follows your rating</caption>
+          <thead><tr><td></td><th scope="col">Rank</th><th scope="col">Rating</th></tr></thead>
+          <tbody>
+            <tr><td class="rank-icon"><span data-rank-emblem="unranked"></span></td><th scope="row">Unranked</th><td>Fewer than 5 ranked games</td></tr>
+            <tr><td class="rank-icon"><span data-rank-emblem="bag"></span></td><th scope="row">Bag</th><td>Under 1000</td></tr>
+            <tr><td class="rank-icon"><span data-rank-emblem="basket"></span></td><th scope="row">Basket</th><td>1000–1099</td></tr>
+            <tr><td class="rank-icon"><span data-rank-emblem="cart"></span></td><th scope="row">Cart</th><td>1100–1199</td></tr>
+            <tr><td class="rank-icon"><span data-rank-emblem="forklift"></span></td><th scope="row">Forklift</th><td>1200–1299</td></tr>
+            <tr><td class="rank-icon"><span data-rank-emblem="truck"></span></td><th scope="row">Truck</th><td>1300–1399</td></tr>
+            <tr><td class="rank-icon"><span data-rank-emblem="roadtrain"></span></td><th scope="row">Road Train</th><td>1400 and up</td></tr>
+            <tr><td class="rank-icon"><span data-rank-emblem="warehouse"></span></td><th scope="row">Warehouse</th><td>Top 10 ranked players</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="actions">
+        <h2>Actions</h2>
+        <p>Your bot answers each state with one line of JSON: <code class="inline">{"tick": 57, "actions": [...]}</code>. There are two kinds of actions.</p>
+        <table class="levels">
+          <caption>Trucks</caption>
+          <thead><tr><th scope="col">Action</th><th scope="col">What it does</th></tr></thead>
+          <tbody>
+            <tr><th scope="row"><code class="inline">claim</code></th><td>Reserve an open order for one of your trucks.</td></tr>
+            <tr><th scope="row"><code class="inline">unassign</code></th><td>Put an order back before anything is loaded. Costs 5 points.</td></tr>
+            <tr><th scope="row"><code class="inline">dispatch</code></th><td>Send the truck out with its loaded orders, with the stops in the order you give.</td></tr>
+            <tr><th scope="row"><code class="inline">route</code></th><td>An optional route of your own. Without it the truck takes the shortest way in metres, ignoring speed limits and traffic.</td></tr>
+            <tr><th scope="row"><code class="inline">return</code></th><td>Send the truck back to the store.</td></tr>
+          </tbody>
+        </table>
+        <table class="levels">
+          <caption>Store robots</caption>
+          <thead><tr><th scope="col">Action</th><th scope="col">What it does</th></tr></thead>
+          <tbody>
+            <tr><th scope="row"><code class="inline">move_up</code> <code class="inline">move_down</code> <code class="inline">move_left</code> <code class="inline">move_right</code></th><td>Move the robot one cell.</td></tr>
+            <tr><th scope="row"><code class="inline">pick_up</code></th><td>Pick from a shelf next to the robot.</td></tr>
+            <tr><th scope="row"><code class="inline">load</code></th><td>Drop the items at a loading bay where a truck is docked.</td></tr>
+            <tr><th scope="row"><code class="inline">wait</code></th><td>Stand still.</td></tr>
+          </tbody>
+        </table>
+        <p>The complete protocol with every field is in <a class="inline-link" href="/BOT_PROTOCOL.md">BOT_PROTOCOL.md</a>. <code class="inline">grocerybot docs</code> prints it in your terminal.</p>
+      </section>
+
+      <section id="score">
+        <h2>Scores and limits</h2>
+        <dl class="facts">
+          <div><dt>On time</dt><dd>100 points plus 20 for each kilometre of road from the nearest player’s store.</dd></div>
+          <div><dt>Late</dt><dd>Every full 8 ticks after the time the customer expects costs 5% of that order’s points.</dd></div>
+          <div><dt>Rush hour</dt><dd>20% more for deliveries completed in the rush hours.</dd></div>
+          <div><dt>Not delivered</dt><dd>An order you claimed but had not delivered when the game ends costs 50 points. Putting an order back before loading costs 5.</dd></div>
+        </dl>
+        <table class="levels">
+          <caption>Limits</caption>
+          <thead><tr><th scope="col">Limit</th><th scope="col">Value</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Reply time per tick</th><td>About 1 second</td></tr>
+            <tr><th scope="row">Messages from your bot</th><td>10 per second. One per tick is enough, and a reply may plan up to 10 ticks ahead.</td></tr>
+            <tr><th scope="row">Actions per tick</th><td>Up to 80: two per robot plus 8 per truck</td></tr>
+            <tr><th scope="row">Orders per truck</th><td>5</td></tr>
+            <tr><th scope="row">Items per robot</th><td>3</td></tr>
+            <tr><th scope="row">Open orders nobody claims</th><td>Expire after 45 ticks</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="errors">
+        <div class="scene" data-scene="oops" aria-hidden="true"></div>
+        <h2>Errors</h2>
+        <dl class="facts">
+          <div><dt><code class="inline">command not found</code></dt><dd>Run the <code class="inline">export PATH=...</code> line the installer printed.</dd></div>
+          <div><dt>Python too old</dt><dd>Install Python 3.11 or newer and run the installer again.</dd></div>
+          <div><dt><code class="inline">No AI to run</code></dt><dd>Go to your bot folder, or run <code class="inline">grocerybot init my-bot</code>.</dd></div>
+          <div><dt>Sent to the login page</dt><dd>The lobby, leaderboard, stats, practice room, player pages and replays need you to log in. Only this page, the front page and the privacy page are open.</dd></div>
+          <div><dt><code class="inline">Connection closed (4001)</code></dt><dd>The room is closed or your token is not valid. In a practice room, copy a new command from the room. For ranked, create a new token on <a class="inline-link" href="/grocerybot-lobby-preview/account#token">your account page</a>.</dd></div>
+          <div><dt>Not in ranked</dt><dd>Check that you started <code class="inline">grocerybot ranked</code> during the 15 minutes before the start, with a valid token. Your status is on <a class="inline-link" href="/grocerybot-lobby-preview/account">your account page</a>.</dd></div>
+          <div><dt>Missed ticks</dt><dd>Your bot replies too slowly. Test with <code class="inline">grocerybot practice</code> and write logs to stderr.</dd></div>
+        </dl>
+      </section>
+    </div>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="shell foot-inner">
+    <p>Grocery Bot is an NM i AI challenge. Map data from OpenStreetMap contributors.</p>
+    <p class="foot-links"><a href="/grocerybot-lobby-preview/how-to-play">How to play</a><a href="/play">Practice</a><a href="https://github.com/astar-as/grocery-bot">Source</a><a href="/privacy">Privacy</a></p>
+  </div>
+</footer>
+<script src="/grocerybot-lobby-preview/static/poses.js" defer></script>
+<script src="/grocerybot-lobby-preview/static/get-started.js" defer></script>
+</body>
+</html>
